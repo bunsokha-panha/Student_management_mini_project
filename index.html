@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="head">
+        <h1 id="heading">Student List Manager</h1>
+        <button id="darkMode">Dark Mode</button>
+    </div>
+    <form id="addStuForm">
+        <div class="input-info">
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter student name...">
+            </div>
+            <div>
+                <label for="major">Major</label>
+                <input type="text" id="major" placeholder="Enter student major...">
+            </div>
+            <div>
+                <label for="unversity">University</label>
+                <input type="text" id="unversity" placeholder="Enter student unversity...">
+            </div>
+            <div id="positionInfo">
+                <label for="position">Position</label>
+                <input type="number" id="position" placeholder="Enter position to insert...">
+            </div>
+        </div>
+        <div>
+            <button type="submit" id="addStu">Add</button>
+            <button type="submit" id="insertBtn">Insert</button>
+            <button style="border: 1px solid lightgray; background-color: white; color: #243b55;" id="cancelBtn" type="button">Cancel</button>
+        </div>
+    </form>
+    <div class="btn-total">
+        <div class="feature-btn">
+            <button id="addBtn" type="button">Add Student</button>
+            <button id="insertStu">Insert Student</button>
+            <button id="removeAll">Remove All Student</button>
+        </div>
+        <div id="totalStu">Total Student: 0</div>
+    </div>
+    <div id="stuContainer"></div>
+    
+</body>
+<script src="main.js"></script>
+</html>

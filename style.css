@@ -1,0 +1,168 @@
+.blue{
+    color: blue;
+}
+.highlight{
+    background-color: rgb(255, 255, 104);
+}
+.darkMode{
+    background: linear-gradient(to right, #141e30, #30465f);
+    color: white;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* buttn mode */
+
+#cancelBtn{
+    display: none;
+}
+#addStuForm{
+    display: none; /* none */
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+#insertBtn{
+    display: none;
+}
+/* buttn mode */
+#positionInfo{
+    display: none;
+}
+.input-info{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.input-info > div{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+#addStuForm input{
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+#addStuForm button{
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+    background-color: #005fd3;
+    color: white;
+    font-weight: bold;
+}
+
+
+.stu-list{
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    border-spacing: 0;
+    padding: 5px;
+}
+.stu-list th, 
+.stu-list td{
+    padding: 10px;
+    border-bottom: 1px solid lightgray;
+    text-align: left;
+}
+.stu-list tr:hover{
+    background-color: lightyellow;
+}
+.stu-list .editBtn{
+    background-color: white;
+    padding: 7px 15px;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #243b55;
+}
+.stu-list .removeBtn{
+    background-color: white;
+    padding: 7px 15px;
+    border: 1px solid crimson;
+    border-radius: 6px;
+    font-weight: bold;
+    color: crimson;
+}
+
+body{
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+}
+.feature-btn{
+    display: flex;
+    gap: 10px;
+}
+.feature-btn > button{
+    padding: 10px 15px;
+}
+#addBtn{
+    border: none;
+    background-color: #005fd3;
+    color: white;
+    font-weight: bold;
+    border-radius: 7px;
+}
+#insertStu{
+    border: 1px solid lightgray;
+    background-color: white;
+    color: #141e30;
+    font-weight: bold;
+    border-radius: 7px;
+}
+#removeAll{
+    border: 1px solid crimson;
+    background-color: white;
+    color: crimson;
+    font-weight: bold;
+    border-radius: 7px;
+}
+.btn-total{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+#darkMode{
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 7px;
+    padding: 10px 15px;
+    font-weight: bold;
+    color: #141e30;
+}
+.noStu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(to right, #abddff, rgb(254, 206, 255));
+    padding: 50px;
+    border-radius: 15px;
+}
+.noStu > img{
+    width: 100px;
+}
+
+#totalStu{
+    background: linear-gradient(to right, rgb(47, 47, 255), rgb(193, 0, 193));
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
