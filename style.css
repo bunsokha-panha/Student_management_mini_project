@@ -47,6 +47,7 @@
     gap: 5px;
 }
 #addStuForm input{
+    width: 100%;
     padding: 8px;
     border-radius: 5px;
     border: 1px solid gray;
@@ -59,7 +60,6 @@
     color: white;
     font-weight: bold;
 }
-
 
 .stu-list{
     width: 100%;
@@ -106,6 +106,7 @@ body{
 .feature-btn{
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
 }
 .feature-btn > button{
     padding: 10px 15px;
@@ -165,4 +166,11 @@ body{
     font-size: 20px;
     padding: 10px 20px;
     border-radius: 8px;
+    min-width: 190px;
+    max-height: 43px;
+}
+.table-btn{
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
 }

@@ -51,7 +51,7 @@ function displayStudents(){
                     <td>${stu.name}</td>
                     <td>${stu.major}</td>
                     <td>${stu.university}</td>
-                    <td>
+                    <td class="table-btn">
                         <button class="editBtn" data-index="${index}">Edit</button>
                         <button class="removeBtn"  data-index="${index}">Remove</button>
                     </td>
